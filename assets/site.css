@@ -1,0 +1,54 @@
+/* Shared look for every app's privacy and support pages. No web fonts, no scripts, no trackers. */
+:root {
+  --bg: #fbf7f0;
+  --fg: #3a2a1f;
+  --muted: #76655a;
+  --rule: #e8dccb;
+  --accent: #a84b22;
+  --card: #f3ead9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1e1915;
+    --fg: #f1e7da;
+    --muted: #b5a596;
+    --rule: #3a3029;
+    --accent: #f0a273;
+    --card: #2a231d;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 2.5rem 1.25rem 4rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Malgun Gothic", Roboto, Helvetica,
+    Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+main { max-width: 46rem; margin: 0 auto; }
+h1 { font-size: 1.7rem; line-height: 1.3; margin: 0 0 0.4rem; }
+h2 {
+  font-size: 1.15rem;
+  margin: 2.5rem 0 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+h3 { font-size: 1rem; margin: 1.75rem 0 0.4rem; }
+p, li { margin: 0.5rem 0; }
+ul { padding-left: 1.3rem; }
+a { color: var(--accent); }
+.meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 2rem; }
+.lede { background: var(--card); border-radius: 10px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.lang { margin: 1rem 0 0; font-size: 0.95rem; }
+.lang a { margin-right: 1rem; }
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+footer a { margin-right: 1rem; }
